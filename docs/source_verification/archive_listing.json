@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Read_me.txt",
+    "size": 1396,
+    "compressed_size": 1396
+  },
+  {
+    "name": "sub-01.mat",
+    "size": 263013736,
+    "compressed_size": 263013736
+  },
+  {
+    "name": "sub-02.mat",
+    "size": 263413628,
+    "compressed_size": 263413628
+  },
+  {
+    "name": "sub-03.mat",
+    "size": 263120834,
+    "compressed_size": 263120834
+  },
+  {
+    "name": "sub-04.mat",
+    "size": 329448599,
+    "compressed_size": 329448599
+  },
+  {
+    "name": "sub-05.mat",
+    "size": 263539836,
+    "compressed_size": 263539836
+  },
+  {
+    "name": "sub-06.mat",
+    "size": 263233358,
+    "compressed_size": 263233358
+  },
+  {
+    "name": "README.md",
+    "size": 1944,
+    "compressed_size": 1944
+  }
+]

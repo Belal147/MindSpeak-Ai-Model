@@ -1,0 +1,17 @@
+{
+  "url": "https://zenodo.org/records/19502794/files/Short_words.zip?download=1",
+  "archive_size": 1645774121,
+  "http_bytes_transferred": 66973,
+  "saved": [
+    {
+      "member": "Read_me.txt",
+      "saved_as": "docs\\source_verification\\Read_me.txt",
+      "sha256": "0e7e7f2d63bf3b7038774eeeafdf859b0957d18337a6361cce098697aced6d29"
+    },
+    {
+      "member": "README.md",
+      "saved_as": "docs\\source_verification\\README.md",
+      "sha256": "1529a376f16305fc6771a57cc3c0bcb3f4b5f476e20794f70868068e35ae25f9"
+    }
+  ]
+}

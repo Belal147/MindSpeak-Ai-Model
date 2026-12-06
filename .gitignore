@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Old git history kept locally (contains raw data, never upload)
+.git_old*/
+
+# Datasets: download them yourself (see README). Only the BCI 2020 checksum list is shared.
+Data/*
+!Data/jeong2022/
+Data/jeong2022/*
+!Data/jeong2022/MANIFEST.tsv
+
+# Third-party papers and page captures: not ours to redistribute
+docs/source_verification/*.pdf
+docs/source_verification/*.png
+docs/source_verification/author_publications.html
+
+# AI training outputs (only the December experiment summaries are shared)
+checkpoints/
+runs/
+wandb/
+*.mat
+*.edf
+*.pt
+*.pth
+*.npz
+*.joblib
+tmp/
+_to_delete/
+models/*
+!models/exp1_tol_mixed/
+!models/exp2_elwasify_check/
+!models/exp3_eegnet_bci2020/
+models/exp*/*
+!models/exp*/metrics.json

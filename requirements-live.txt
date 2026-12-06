@@ -1,0 +1,2 @@
+# Optional: install explicitly once, only for supported BrainFlow hardware.
+brainflow>=5.0

@@ -1,0 +1,427 @@
+{
+  "mapping_version": "horc_actichamp_primary_v2",
+  "physical_channels": [
+    "F3",
+    "Fz",
+    "FC3",
+    "C3",
+    "Cz",
+    "CP3",
+    "P3",
+    "T7"
+  ],
+  "source_rows_one_based": [
+    3,
+    2,
+    39,
+    8,
+    24,
+    44,
+    14,
+    9
+  ],
+  "classes_one_based": {
+    "1": "out",
+    "2": "in",
+    "3": "up"
+  },
+  "source_sample_rate": 256,
+  "imagery_field_seconds": 5,
+  "rest_field_seconds": 2,
+  "subjects": [
+    {
+      "subject": "sub-03",
+      "sha256": "6573e0b1a7e6762ea501bd5ecb9e001fa299fb8a10c9f260b3d7a5df4985c325",
+      "imagery_cells_shape": [
+        3,
+        100
+      ],
+      "rest_cells_shape": [
+        3,
+        100
+      ],
+      "source_channels": 64,
+      "imagery_samples": 1280,
+      "rest_samples": 512,
+      "mapping_checks": [
+        {
+          "label": "out",
+          "edf_event_value": 2,
+          "max_abs_error_uv": 0.0021915533731089454,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "in",
+          "edf_event_value": 1,
+          "max_abs_error_uv": 0.0021921610785398116,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "up",
+          "edf_event_value": 3,
+          "max_abs_error_uv": 0.0021916885802113484,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        }
+      ],
+      "rest_trials_checked": 216,
+      "constant_rest_trial_channels": 0,
+      "max_last_2s_vs_rest_absolute_difference_uv": 117.24620126624042
+    },
+    {
+      "subject": "sub-04",
+      "sha256": "6d79b9f2f05ae3fe6a9ff382fa84697c94b599664e63ac1f4027c98c1c47694c",
+      "imagery_cells_shape": [
+        3,
+        100
+      ],
+      "rest_cells_shape": [
+        3,
+        100
+      ],
+      "source_channels": 80,
+      "imagery_samples": 1280,
+      "rest_samples": 512,
+      "mapping_checks": [
+        {
+          "label": "out",
+          "edf_event_value": 2,
+          "max_abs_error_uv": 0.00756209128098817,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "in",
+          "edf_event_value": 1,
+          "max_abs_error_uv": 0.007562084016683457,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "up",
+          "edf_event_value": 3,
+          "max_abs_error_uv": 0.007560650379218714,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        }
+      ],
+      "rest_trials_checked": 216,
+      "constant_rest_trial_channels": 0,
+      "max_last_2s_vs_rest_absolute_difference_uv": 796.7917238288486
+    },
+    {
+      "subject": "sub-05",
+      "sha256": "4c6177072ca6fae7176e5b49085186ca9903d9f8fb87d72d9c2f31aa21584c1a",
+      "imagery_cells_shape": [
+        3,
+        100
+      ],
+      "rest_cells_shape": [
+        3,
+        100
+      ],
+      "source_channels": 64,
+      "imagery_samples": 1280,
+      "rest_samples": 512,
+      "mapping_checks": [
+        {
+          "label": "out",
+          "edf_event_value": 2,
+          "max_abs_error_uv": 0.6979983556345815,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "in",
+          "edf_event_value": 1,
+          "max_abs_error_uv": 0.6979683888457657,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "up",
+          "edf_event_value": 3,
+          "max_abs_error_uv": 0.6977500012253586,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        }
+      ],
+      "rest_trials_checked": 216,
+      "constant_rest_trial_channels": 0,
+      "max_last_2s_vs_rest_absolute_difference_uv": 84.19598992487418
+    },
+    {
+      "subject": "sub-06",
+      "sha256": "8da3bdb8a4b8cca7ae25ecfd16cf974a6f1f376916c1bab9afa79e8978b36308",
+      "imagery_cells_shape": [
+        3,
+        100
+      ],
+      "rest_cells_shape": [
+        3,
+        100
+      ],
+      "source_channels": 64,
+      "imagery_samples": 1280,
+      "rest_samples": 512,
+      "mapping_checks": [
+        {
+          "label": "out",
+          "edf_event_value": 2,
+          "max_abs_error_uv": 0.0015248196415740267,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "in",
+          "edf_event_value": 1,
+          "max_abs_error_uv": 0.0015259698650496034,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        },
+        {
+          "label": "up",
+          "edf_event_value": 3,
+          "max_abs_error_uv": 0.001525358456078152,
+          "verified_channels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "CP3",
+            "P3",
+            "T7"
+          ],
+          "edf_column_labels": [
+            "F3",
+            "Fz",
+            "FC3",
+            "C3",
+            "Cz",
+            "P1",
+            "P3",
+            "T7"
+          ],
+          "mapping_version": "horc_actichamp_primary_v2"
+        }
+      ],
+      "rest_trials_checked": 216,
+      "constant_rest_trial_channels": 0,
+      "max_last_2s_vs_rest_absolute_difference_uv": 111.44918672785755
+    }
+  ],
+  "no_models_trained": true,
+  "limitation": "Author documentation verifies intended semantics; it does not reconstruct missing absolute timestamps or prove all artifact removal succeeded."
+}
